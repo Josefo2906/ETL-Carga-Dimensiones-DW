@@ -11,6 +11,7 @@ builder.Services.AddHttpClient("DummyJsonClient", client =>
 
 builder.Services.AddSingleton<DimensionEtlService>();
 builder.Services.AddHostedService<Worker>();
+builder.Services.AddSingleton<FactEtlService>();
 
 var host = builder.Build();
 host.Run();
